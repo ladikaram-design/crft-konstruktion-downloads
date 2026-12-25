@@ -24,6 +24,30 @@
                                      "size":  3179355,
                                      "sha256":  "dd686b23b15a37aa29f364c390eaf9cbfbd3be5438bf9016face79dc129f9bcd"
                                  }
+                     },
+                     {
+                         "id":  "versus",
+                         "name":  "CRFT VERSUS",
+                         "tagline":  "Your mix next to your references",
+                         "description":  "Put it last on the master and drop in up to 16 songs you trust. A is your mix, B is the reference, both at the same loudness. The line at the top tells you what differs most.\n\nCompare loudness, dynamics, stereo width and the whole spectrum, or listen to one part of it. A render always comes out as your untouched mix.",
+                         "category":  "Mix",
+                         "colour":  "f39a3c",
+                         "picture":  "https://raw.githubusercontent.com/ladikaram-design/crft-konstruktion-downloads/main/pictures/versus-87fb5f7b.png",
+                         "version":  "0.1.0",
+                         "notes":  "First version in the Center.",
+                         "beta":  true,
+                         "access":  "free",
+                         "oldNames":  [
+
+                                      ],
+                         "extras":  [
+
+                                    ],
+                         "win":  {
+                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/versus-0.1.0/versus-0.1.0-windows.zip",
+                                     "size":  3515648,
+                                     "sha256":  "4db0d57f0d433c83794d6644779d4350fbf4f1b641c2ccab4524de11fe3e36de"
+                                 }
                      }
                  ]
 }
