@@ -1,0 +1,29 @@
+{
+    "format":  1,
+    "products":  [
+                     {
+                         "id":  "phase-police",
+                         "name":  "CRFT PHASE POLICE",
+                         "tagline":  "Kick and bass that stop fighting",
+                         "description":  "Put it on the bass and send the kick to its sidechain. A traffic light tells you if the two push together or cancel each other out, and Analyze looks for the fix.\n\nSidechain ducks the bass under the kick. Shaper cuts the sound into up to three bands and gives each one its own curve.",
+                         "category":  "Mix",
+                         "colour":  "1fae5c",
+                         "picture":  "https://raw.githubusercontent.com/ladikaram-design/crft-konstruktion-downloads/main/pictures/phase-police-6b6b310a.png",
+                         "version":  "1.4.0",
+                         "notes":  "First version in the Center.",
+                         "beta":  true,
+                         "access":  "free",
+                         "oldNames":  [
+
+                                      ],
+                         "extras":  [
+
+                                    ],
+                         "win":  {
+                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/phase-police-1.4.0/phase-police-1.4.0-windows.zip",
+                                     "size":  3179355,
+                                     "sha256":  "dd686b23b15a37aa29f364c390eaf9cbfbd3be5438bf9016face79dc129f9bcd"
+                                 }
+                     }
+                 ]
+}
