@@ -48,6 +48,30 @@
                                      "size":  3515648,
                                      "sha256":  "4db0d57f0d433c83794d6644779d4350fbf4f1b641c2ccab4524de11fe3e36de"
                                  }
+                     },
+                     {
+                         "id":  "teleport",
+                         "name":  "CRFT TELEPORT",
+                         "tagline":  "Hear your DAW on any phone",
+                         "description":  "Put it on the master, press Start and scan the QR code. Your phone plays what your DAW plays, on Wi-Fi or over the internet, with a short delay and without an app or an account. Send the link to a friend and they can listen too.\n\nQuick Drop records the master and puts the file on your phone. Over the internet the sound goes through Cloudflare, and anyone with the link can listen until you stop.",
+                         "category":  "Share",
+                         "colour":  "f2513a",
+                         "picture":  "https://raw.githubusercontent.com/ladikaram-design/crft-konstruktion-downloads/main/pictures/teleport-237d26bc.png",
+                         "version":  "1.2.0",
+                         "notes":  "First version in the Center.",
+                         "beta":  true,
+                         "access":  "free",
+                         "oldNames":  [
+
+                                      ],
+                         "extras":  [
+                                        "cloudflared"
+                                    ],
+                         "win":  {
+                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/teleport-1.2.0/teleport-1.2.0-windows.zip",
+                                     "size":  22660843,
+                                     "sha256":  "be75b0a4181cb16d403e6ea49f7008d4c94bd367a4e4a7671e9b957a136604e4"
+                                 }
                      }
                  ]
 }
