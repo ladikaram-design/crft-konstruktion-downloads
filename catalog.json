@@ -47,6 +47,11 @@
                                      "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/versus-0.1.0/versus-0.1.0-windows.zip",
                                      "size":  3515648,
                                      "sha256":  "4db0d57f0d433c83794d6644779d4350fbf4f1b641c2ccab4524de11fe3e36de"
+                                 },
+                         "mac":  {
+                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/versus-0.1.0/versus-0.1.0-mac.zip",
+                                     "size":  10115107,
+                                     "sha256":  "e445ae78ce555a9bf458b241724f8b8b0b67ce5b690ac0cac008d95ece6869ae"
                                  }
                      },
                      {
