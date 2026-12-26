@@ -38,8 +38,8 @@
                          "category":  "Mix",
                          "colour":  "f39a3c",
                          "picture":  "https://raw.githubusercontent.com/ladikaram-design/crft-konstruktion-downloads/main/pictures/versus-87fb5f7b.png",
-                         "version":  "0.1.0",
-                         "notes":  "First version in the Center.",
+                         "version":  "0.1.1",
+                         "notes":  "A test of the update button. Nothing in the plugin has changed.",
                          "beta":  true,
                          "access":  "free",
                          "oldNames":  [
@@ -49,14 +49,14 @@
 
                                     ],
                          "win":  {
-                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/versus-0.1.0/versus-0.1.0-windows.zip",
-                                     "size":  3515648,
-                                     "sha256":  "4db0d57f0d433c83794d6644779d4350fbf4f1b641c2ccab4524de11fe3e36de"
+                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/versus-0.1.1/versus-0.1.1-windows.zip",
+                                     "size":  3515645,
+                                     "sha256":  "7fd671ad4a4c150e2f54191aeb316fc17164a89a9a7d8b68074b21be08d1bd76"
                                  },
                          "mac":  {
-                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/versus-0.1.0/versus-0.1.0-mac.zip",
-                                     "size":  10115107,
-                                     "sha256":  "e445ae78ce555a9bf458b241724f8b8b0b67ce5b690ac0cac008d95ece6869ae"
+                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/versus-0.1.1/versus-0.1.1-mac.zip",
+                                     "size":  10115062,
+                                     "sha256":  "17e0120698e1a51b2bff35ba9ab5e8de5d78ab3028d36fe841960f546c97bc85"
                                  }
                      },
                      {
