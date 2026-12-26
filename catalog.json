@@ -9,8 +9,8 @@
                          "category":  "Mix",
                          "colour":  "1fae5c",
                          "picture":  "https://raw.githubusercontent.com/ladikaram-design/crft-konstruktion-downloads/main/pictures/phase-police-6b6b310a.png",
-                         "version":  "1.4.1",
-                         "notes":  "Tells you when no kick reaches the sidechain, and where to switch it on in FL Studio.",
+                         "version":  "1.4.2",
+                         "notes":  "A test of the update button. Nothing in the plugin has changed.",
                          "beta":  true,
                          "access":  "free",
                          "oldNames":  [
@@ -20,14 +20,14 @@
 
                                     ],
                          "win":  {
-                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/phase-police-1.4.1/phase-police-1.4.1-windows.zip",
-                                     "size":  3181187,
-                                     "sha256":  "bfc324aeeefec493885b44274bd4ef67bfa3c2008418902de62b97f7856654de"
+                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/phase-police-1.4.2/phase-police-1.4.2-windows.zip",
+                                     "size":  3181185,
+                                     "sha256":  "bc36df2ab52e7ee2f3c74886453c903f715d713275ee54d8a77c94e26b759227"
                                  },
                          "mac":  {
-                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/phase-police-1.4.1/phase-police-1.4.1-mac.zip",
-                                     "size":  8923921,
-                                     "sha256":  "2ae9588b6f88668a90a04f69f6bc68d4b724e4e6bbdebc4f15d129f7dc3b50c0"
+                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/phase-police-1.4.2/phase-police-1.4.2-mac.zip",
+                                     "size":  8923919,
+                                     "sha256":  "1a4411df11350a9295d73942dd1f80ae48fb0f071bedfbc14bef70f571629960"
                                  }
                      },
                      {
