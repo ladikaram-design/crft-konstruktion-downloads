@@ -67,8 +67,8 @@
                          "category":  "Share",
                          "colour":  "f2513a",
                          "picture":  "https://raw.githubusercontent.com/ladikaram-design/crft-konstruktion-downloads/main/pictures/teleport-237d26bc.png",
-                         "version":  "1.2.0",
-                         "notes":  "First version in the Center.",
+                         "version":  "1.2.1",
+                         "notes":  "A test of the update button. Nothing in the plugin has changed.",
                          "beta":  true,
                          "access":  "free",
                          "oldNames":  [
@@ -78,14 +78,14 @@
                                         "cloudflared"
                                     ],
                          "win":  {
-                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/teleport-1.2.0/teleport-1.2.0-windows.zip",
-                                     "size":  22660843,
-                                     "sha256":  "be75b0a4181cb16d403e6ea49f7008d4c94bd367a4e4a7671e9b957a136604e4"
+                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/teleport-1.2.1/teleport-1.2.1-windows.zip",
+                                     "size":  22660841,
+                                     "sha256":  "4d1132c4bc039492d0a7d418a4e9b4844b1bb2f0f21a2a01cc2ddd4a65ca2ae6"
                                  },
                          "mac":  {
-                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/teleport-1.2.0/teleport-1.2.0-mac.zip",
-                                     "size":  53186764,
-                                     "sha256":  "9198eab3f82da296789d3a4a2a19a22e3db27f66affc0ae7d833bc09afc65a6b"
+                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/teleport-1.2.1/teleport-1.2.1-mac.zip",
+                                     "size":  53186828,
+                                     "sha256":  "fa3ab426cc946967fb53ae1df10137fe68199aecf20c7a889b7ebe5514d1cf1d"
                                  }
                      }
                  ],
