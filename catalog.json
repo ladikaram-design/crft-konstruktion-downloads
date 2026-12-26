@@ -76,6 +76,11 @@
                                      "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/teleport-1.2.0/teleport-1.2.0-windows.zip",
                                      "size":  22660843,
                                      "sha256":  "be75b0a4181cb16d403e6ea49f7008d4c94bd367a4e4a7671e9b957a136604e4"
+                                 },
+                         "mac":  {
+                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/teleport-1.2.0/teleport-1.2.0-mac.zip",
+                                     "size":  53186764,
+                                     "sha256":  "9198eab3f82da296789d3a4a2a19a22e3db27f66affc0ae7d833bc09afc65a6b"
                                  }
                      }
                  ]
