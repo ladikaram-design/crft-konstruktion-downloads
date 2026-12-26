@@ -88,5 +88,18 @@
                                      "sha256":  "9198eab3f82da296789d3a4a2a19a22e3db27f66affc0ae7d833bc09afc65a6b"
                                  }
                      }
-                 ]
+                 ],
+    "center":  {
+                   "version":  "1.1.0",
+                   "win":  {
+                               "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/center-1.1.0/Konstruktion-Center-1.1.0-Setup.exe",
+                               "size":  6649856,
+                               "sha256":  "ff142a3d9425273c3ae5cd631b6881a4f4b6346ea22b473a9ff3dedc400dd645"
+                           },
+                   "mac":  {
+                               "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/center-1.1.0/Konstruktion-Center-1.1.0-Mac.pkg",
+                               "size":  3766107,
+                               "sha256":  "55000f9f8ac540668623bb40c6809727876534ae15f35726f0f7c20d0c6fd246"
+                           }
+               }
 }
