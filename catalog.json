@@ -9,8 +9,8 @@
                          "category":  "Mix",
                          "colour":  "1fae5c",
                          "picture":  "https://raw.githubusercontent.com/ladikaram-design/crft-konstruktion-downloads/main/pictures/phase-police-6b6b310a.png",
-                         "version":  "1.4.0",
-                         "notes":  "First version in the Center.",
+                         "version":  "1.4.1",
+                         "notes":  "Tells you when no kick reaches the sidechain, and where to switch it on in FL Studio.",
                          "beta":  true,
                          "access":  "free",
                          "oldNames":  [
@@ -20,9 +20,14 @@
 
                                     ],
                          "win":  {
-                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/phase-police-1.4.0/phase-police-1.4.0-windows.zip",
-                                     "size":  3179355,
-                                     "sha256":  "dd686b23b15a37aa29f364c390eaf9cbfbd3be5438bf9016face79dc129f9bcd"
+                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/phase-police-1.4.1/phase-police-1.4.1-windows.zip",
+                                     "size":  3181187,
+                                     "sha256":  "bfc324aeeefec493885b44274bd4ef67bfa3c2008418902de62b97f7856654de"
+                                 },
+                         "mac":  {
+                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/phase-police-1.4.1/phase-police-1.4.1-mac.zip",
+                                     "size":  8923921,
+                                     "sha256":  "2ae9588b6f88668a90a04f69f6bc68d4b724e4e6bbdebc4f15d129f7dc3b50c0"
                                  }
                      },
                      {
