@@ -87,6 +87,30 @@
                                      "size":  53186828,
                                      "sha256":  "fa3ab426cc946967fb53ae1df10137fe68199aecf20c7a889b7ebe5514d1cf1d"
                                  }
+                     },
+                     {
+                         "id":  "ripz",
+                         "name":  "CRFT RIPZ",
+                         "tagline":  "Loop it, shrink it, drop it",
+                         "description":  "Hold Capture and RIPZ loops what is playing, in time. Turn up Intensity and the loop shrinks from a quarter note down to a buzz. Let go and the song is back, right on the drop.\n\nDepth adds filter, echo, reverb, noise, pitch, drive and width to the build. Automate both and it is the same every time.",
+                         "category":  "Effects",
+                         "colour":  "ea3f2b",
+                         "picture":  "https://raw.githubusercontent.com/ladikaram-design/crft-konstruktion-downloads/main/pictures/ripz-8db7372f.png",
+                         "version":  "1.1.0",
+                         "notes":  "First version in the Konstruktion Center.",
+                         "beta":  true,
+                         "access":  "free",
+                         "oldNames":  [
+
+                                      ],
+                         "extras":  [
+
+                                    ],
+                         "win":  {
+                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/ripz-1.1.0/ripz-1.1.0-windows.zip",
+                                     "size":  3044058,
+                                     "sha256":  "a1f79d622b3d0269197a2961de42714fe32ed9f7f92152ae8c46d5c8f8c63880"
+                                 }
                      }
                  ],
     "center":  {
