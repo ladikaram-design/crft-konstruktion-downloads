@@ -135,6 +135,30 @@
                                      "size":  3103607,
                                      "sha256":  "ca2d32fa7dc56ca41971b56d8e31f363bd1ece227f671917d04b421a90ed5a7a"
                                  }
+                     },
+                     {
+                         "id":  "aviator",
+                         "name":  "CRFT AVIATOR",
+                         "tagline":  "Your sound takes off",
+                         "description":  "Press Take off and your sound changes more and more while the plane climbs. Hear something good? Cash out keeps the sound of that moment, and you can go back to any sound you kept.\n\nDrive, filter, movement, stereo, space, destroy and punch take part, and you can switch each one off. Record a flight and drag it into your song.",
+                         "category":  "Effects",
+                         "colour":  "e2f514",
+                         "picture":  "https://raw.githubusercontent.com/ladikaram-design/crft-konstruktion-downloads/main/pictures/aviator-fec9467e.png",
+                         "version":  "1.1.0",
+                         "notes":  "First version in the Konstruktion Center.",
+                         "beta":  true,
+                         "access":  "free",
+                         "oldNames":  [
+
+                                      ],
+                         "extras":  [
+
+                                    ],
+                         "win":  {
+                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/aviator-1.1.0/aviator-1.1.0-windows.zip",
+                                     "size":  3533872,
+                                     "sha256":  "7749bf492e32cafce1038ab9213bd27b391dc4ecb6546a5811ae7b4ff0824f86"
+                                 }
                      }
                  ],
     "center":  {
