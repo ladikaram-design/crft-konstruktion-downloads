@@ -183,6 +183,30 @@
                                      "size":  2984286,
                                      "sha256":  "c48a72504612c94fe46e99d03c7e74e4b6d1eb29b6a7dbafca3976a0dbfad446"
                                  }
+                     },
+                     {
+                         "id":  "mobile",
+                         "name":  "CRFT MOBILE",
+                         "tagline":  "Ten ways to make a melody",
+                         "description":  "Pick a key and one of ten ways to make a melody, then press Tip it for a new one. Every note stays in key. Lock the notes you like, or drag them to change them.\n\nLoad your own VST3 synth inside it, or use the small sound it comes with. Drag the notes into your song.",
+                         "category":  "Melody",
+                         "colour":  "2563c9",
+                         "picture":  "https://raw.githubusercontent.com/ladikaram-design/crft-konstruktion-downloads/main/pictures/mobile-cc738618.png",
+                         "version":  "0.3.0",
+                         "notes":  "First version in the Konstruktion Center.",
+                         "beta":  true,
+                         "access":  "free",
+                         "oldNames":  [
+
+                                      ],
+                         "extras":  [
+
+                                    ],
+                         "win":  {
+                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/mobile-0.3.0/mobile-0.3.0-windows.zip",
+                                     "size":  3181414,
+                                     "sha256":  "ec33f1ea28e1ce97196b0b6c50137f364c25ada041d19be70a747effdc95bc80"
+                                 }
                      }
                  ],
     "center":  {
