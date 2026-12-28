@@ -279,7 +279,7 @@
                          "colour":  "1c67dc",
                          "picture":  "https://raw.githubusercontent.com/ladikaram-design/crft-konstruktion-downloads/main/pictures/fill-t-plus-744dba6a.png",
                          "version":  "0.2.1",
-                         "notes":  "Stopping your DAW now always silences the plugin, and its play button is a real stop. A loop you drag into your DAW no longer plays twice.",
+                         "notes":  "Stopping your DAW now always stops FILL-T+ too, also when its own play button was on.",
                          "beta":  true,
                          "access":  "free",
                          "oldNames":  [
