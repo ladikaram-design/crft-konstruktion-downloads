@@ -182,8 +182,8 @@
                          "category":  "Melody",
                          "colour":  "2563c9",
                          "picture":  "https://raw.githubusercontent.com/ladikaram-design/crft-konstruktion-downloads/main/pictures/mobile-cc738618.png",
-                         "version":  "0.3.0",
-                         "notes":  "First version in the Konstruktion Center.",
+                         "version":  "0.3.1",
+                         "notes":  "Stopping your DAW now always silences the plugin, and its play button is a real stop. A loop you drag into your DAW no longer plays twice.",
                          "beta":  true,
                          "access":  "free",
                          "oldNames":  [
@@ -193,9 +193,9 @@
 
                                     ],
                          "win":  {
-                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/mobile-0.3.0/mobile-0.3.0-windows.zip",
-                                     "size":  3181414,
-                                     "sha256":  "ec33f1ea28e1ce97196b0b6c50137f364c25ada041d19be70a747effdc95bc80"
+                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/mobile-0.3.1/mobile-0.3.1-windows.zip",
+                                     "size":  3183074,
+                                     "sha256":  "ee4510dac010872953f4fa024eef20e6836f5b5b246b70dd6e0dd3569926deca"
                                  }
                      },
                      {
