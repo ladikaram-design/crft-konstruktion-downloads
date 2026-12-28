@@ -279,6 +279,30 @@
                                      "size":  3218917,
                                      "sha256":  "a7dd81ffc83e43402160717fa395fbef138df3e7c4e4e21888859bba36c1d04e"
                                  }
+                     },
+                     {
+                         "id":  "fill-t-plus",
+                         "name":  "CRFT FILL-T+",
+                         "tagline":  "Drum fills from your own drums",
+                         "description":  "Pick a folder or one of your samples and press Fill. You get a new drum fill every time, in the tempo of your song. Choose the kind, one or two bars, and how wild it is.\n\nEvery ball on the track is a hit, and its colour says which drum it is. Drag the fill into your song as sound or as notes.",
+                         "category":  "Loops",
+                         "colour":  "1c67dc",
+                         "picture":  "https://raw.githubusercontent.com/ladikaram-design/crft-konstruktion-downloads/main/pictures/fill-t-plus-744dba6a.png",
+                         "version":  "0.2.0",
+                         "notes":  "First version in the Konstruktion Center.",
+                         "beta":  true,
+                         "access":  "free",
+                         "oldNames":  [
+
+                                      ],
+                         "extras":  [
+
+                                    ],
+                         "win":  {
+                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/fill-t-plus-0.2.0/fill-t-plus-0.2.0-windows.zip",
+                                     "size":  7996761,
+                                     "sha256":  "47f9ac29cf0e4f6c67d0518b2c380bceb4c145446f0505ddac0cfcf236a57fa6"
+                                 }
                      }
                  ],
     "center":  {
