@@ -231,6 +231,30 @@
                                      "size":  3733439,
                                      "sha256":  "45ab3ee4b67acd2d4958452e4c4f2185ebf4b0fcbcc1dff97932f0912360b891"
                                  }
+                     },
+                     {
+                         "id":  "chopshop",
+                         "name":  "CRFT CHOPSHOP",
+                         "tagline":  "House grooves from your loops",
+                         "description":  "Add your own sample packs. Lanes builds a drum groove from them, one lane for each drum. Chop cuts loops into pieces and puts them back in a new order.\n\nRoll one lane or one idea again and keep the rest. Drag the result into your song as one WAV of exactly the right length.",
+                         "category":  "Loops",
+                         "colour":  "ff5a3c",
+                         "picture":  "https://raw.githubusercontent.com/ladikaram-design/crft-konstruktion-downloads/main/pictures/chopshop-23bae05b.png",
+                         "version":  "0.2.0",
+                         "notes":  "First version in the Konstruktion Center.",
+                         "beta":  true,
+                         "access":  "free",
+                         "oldNames":  [
+
+                                      ],
+                         "extras":  [
+
+                                    ],
+                         "win":  {
+                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/chopshop-0.2.0/chopshop-0.2.0-windows.zip",
+                                     "size":  4147798,
+                                     "sha256":  "4cdfe88b6f1366ab62876b01c135e2fdc70c9b0dc7b64b4e261cd4738de5ce45"
+                                 }
                      }
                  ],
     "center":  {
