@@ -159,6 +159,30 @@
                                      "size":  3533872,
                                      "sha256":  "7749bf492e32cafce1038ab9213bd27b391dc4ecb6546a5811ae7b4ff0824f86"
                                  }
+                     },
+                     {
+                         "id":  "tonic",
+                         "name":  "CRFT TONIC",
+                         "tagline":  "The key of what is playing",
+                         "description":  "Put it on a track, a loop or the master and press play. TONIC writes the key in big letters, says how sure it is, and shows the code DJs use to mix in key.\n\nIt also tells you if the music is in tune. It only listens: your sound is not changed.",
+                         "category":  "Mix",
+                         "colour":  "d6341f",
+                         "picture":  "https://raw.githubusercontent.com/ladikaram-design/crft-konstruktion-downloads/main/pictures/tonic-30874876.png",
+                         "version":  "1.1.0",
+                         "notes":  "First version in the Konstruktion Center.",
+                         "beta":  true,
+                         "access":  "free",
+                         "oldNames":  [
+
+                                      ],
+                         "extras":  [
+
+                                    ],
+                         "win":  {
+                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/tonic-1.1.0/tonic-1.1.0-windows.zip",
+                                     "size":  2984286,
+                                     "sha256":  "c48a72504612c94fe46e99d03c7e74e4b6d1eb29b6a7dbafca3976a0dbfad446"
+                                 }
                      }
                  ],
     "center":  {
