@@ -255,6 +255,30 @@
                                      "size":  4147798,
                                      "sha256":  "4cdfe88b6f1366ab62876b01c135e2fdc70c9b0dc7b64b4e261cd4738de5ce45"
                                  }
+                     },
+                     {
+                         "id":  "cerberus",
+                         "name":  "CRFT CERBERUS",
+                         "tagline":  "Three lines, one key",
+                         "description":  "Three heads write lines that belong together: high, mid and low. Pick a key and a kind of line, press Generate, and change any note on the grid.\n\nLoad one VST3 synth inside it and all the heads play it. Drag the notes into your song, or let it play along with your clips.",
+                         "category":  "Melody",
+                         "colour":  "f3b02a",
+                         "picture":  "https://raw.githubusercontent.com/ladikaram-design/crft-konstruktion-downloads/main/pictures/cerberus-798e7e9c.png",
+                         "version":  "0.2.0",
+                         "notes":  "First version in the Konstruktion Center.",
+                         "beta":  true,
+                         "access":  "free",
+                         "oldNames":  [
+
+                                      ],
+                         "extras":  [
+
+                                    ],
+                         "win":  {
+                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/cerberus-0.2.0/cerberus-0.2.0-windows.zip",
+                                     "size":  3218917,
+                                     "sha256":  "a7dd81ffc83e43402160717fa395fbef138df3e7c4e4e21888859bba36c1d04e"
+                                 }
                      }
                  ],
     "center":  {
