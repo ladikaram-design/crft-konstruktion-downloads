@@ -206,8 +206,8 @@
                          "category":  "Loops",
                          "colour":  "e8452c",
                          "picture":  "https://raw.githubusercontent.com/ladikaram-design/crft-konstruktion-downloads/main/pictures/ammo-box-607ee6d5.png",
-                         "version":  "0.2.0",
-                         "notes":  "First version in the Konstruktion Center.",
+                         "version":  "0.2.1",
+                         "notes":  "Stopping your DAW now always silences the plugin, and its play button is a real stop. A loop you drag into your DAW no longer plays twice.",
                          "beta":  true,
                          "access":  "free",
                          "oldNames":  [
@@ -217,9 +217,9 @@
 
                                     ],
                          "win":  {
-                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/ammo-box-0.2.0/ammo-box-0.2.0-windows.zip",
-                                     "size":  3733439,
-                                     "sha256":  "45ab3ee4b67acd2d4958452e4c4f2185ebf4b0fcbcc1dff97932f0912360b891"
+                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/ammo-box-0.2.1/ammo-box-0.2.1-windows.zip",
+                                     "size":  3736590,
+                                     "sha256":  "d6df9ea98de16924cc6c8f8768c71e980038a00967fa763f0d08df2fa628b1c1"
                                  }
                      },
                      {
