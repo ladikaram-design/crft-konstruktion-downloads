@@ -230,8 +230,8 @@
                          "category":  "Loops",
                          "colour":  "ff5a3c",
                          "picture":  "https://raw.githubusercontent.com/ladikaram-design/crft-konstruktion-downloads/main/pictures/chopshop-23bae05b.png",
-                         "version":  "0.2.0",
-                         "notes":  "First version in the Konstruktion Center.",
+                         "version":  "0.2.1",
+                         "notes":  "Stopping your DAW now always silences the plugin, and its play button is a real stop. A loop you drag into your DAW no longer plays twice.",
                          "beta":  true,
                          "access":  "free",
                          "oldNames":  [
@@ -241,9 +241,9 @@
 
                                     ],
                          "win":  {
-                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/chopshop-0.2.0/chopshop-0.2.0-windows.zip",
-                                     "size":  4147798,
-                                     "sha256":  "4cdfe88b6f1366ab62876b01c135e2fdc70c9b0dc7b64b4e261cd4738de5ce45"
+                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/chopshop-0.2.1/chopshop-0.2.1-windows.zip",
+                                     "size":  4145778,
+                                     "sha256":  "f3d0eea2793b1efe487bc887f738d4f06c1dac25f2f5bc996c67d2674b286c86"
                                  }
                      },
                      {
