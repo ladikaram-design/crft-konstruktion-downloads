@@ -207,6 +207,30 @@
                                      "size":  3181414,
                                      "sha256":  "ec33f1ea28e1ce97196b0b6c50137f364c25ada041d19be70a747effdc95bc80"
                                  }
+                     },
+                     {
+                         "id":  "ammo-box",
+                         "name":  "CRFT AMMO BOX",
+                         "tagline":  "Nine loops that fit together",
+                         "description":  "Drop in a sample pack or your whole library. Generate finds up to nine of your own loops that fit in key, tempo and rhythm. Keep the ones you like and swap the rest.\n\nMake it mine cuts them up into something new. Drag one loop, or all of them, into your song. Your samples stay on your computer.",
+                         "category":  "Loops",
+                         "colour":  "e8452c",
+                         "picture":  "https://raw.githubusercontent.com/ladikaram-design/crft-konstruktion-downloads/main/pictures/ammo-box-607ee6d5.png",
+                         "version":  "0.2.0",
+                         "notes":  "First version in the Konstruktion Center.",
+                         "beta":  true,
+                         "access":  "free",
+                         "oldNames":  [
+
+                                      ],
+                         "extras":  [
+
+                                    ],
+                         "win":  {
+                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/ammo-box-0.2.0/ammo-box-0.2.0-windows.zip",
+                                     "size":  3733439,
+                                     "sha256":  "45ab3ee4b67acd2d4958452e4c4f2185ebf4b0fcbcc1dff97932f0912360b891"
+                                 }
                      }
                  ],
     "center":  {
