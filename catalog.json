@@ -278,8 +278,8 @@
                          "category":  "Loops",
                          "colour":  "1c67dc",
                          "picture":  "https://raw.githubusercontent.com/ladikaram-design/crft-konstruktion-downloads/main/pictures/fill-t-plus-744dba6a.png",
-                         "version":  "0.2.0",
-                         "notes":  "First version in the Konstruktion Center.",
+                         "version":  "0.2.1",
+                         "notes":  "Stopping your DAW now always silences the plugin, and its play button is a real stop. A loop you drag into your DAW no longer plays twice.",
                          "beta":  true,
                          "access":  "free",
                          "oldNames":  [
@@ -289,9 +289,9 @@
 
                                     ],
                          "win":  {
-                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/fill-t-plus-0.2.0/fill-t-plus-0.2.0-windows.zip",
-                                     "size":  7996761,
-                                     "sha256":  "47f9ac29cf0e4f6c67d0518b2c380bceb4c145446f0505ddac0cfcf236a57fa6"
+                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/fill-t-plus-0.2.1/fill-t-plus-0.2.1-windows.zip",
+                                     "size":  7997144,
+                                     "sha256":  "6cd467f7febcc819fea6a3c2e53e8c19d1bf33358570759b4b41ff7d6424703d"
                                  }
                      }
                  ],
