@@ -254,8 +254,8 @@
                          "category":  "Melody",
                          "colour":  "f3b02a",
                          "picture":  "https://raw.githubusercontent.com/ladikaram-design/crft-konstruktion-downloads/main/pictures/cerberus-798e7e9c.png",
-                         "version":  "0.2.0",
-                         "notes":  "First version in the Konstruktion Center.",
+                         "version":  "0.2.1",
+                         "notes":  "After you drag a line into your DAW, CERBERUS goes quiet in the song, so you no longer hear it twice. Press play to bring it back.",
                          "beta":  true,
                          "access":  "free",
                          "oldNames":  [
@@ -265,9 +265,9 @@
 
                                     ],
                          "win":  {
-                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/cerberus-0.2.0/cerberus-0.2.0-windows.zip",
-                                     "size":  3218917,
-                                     "sha256":  "a7dd81ffc83e43402160717fa395fbef138df3e7c4e4e21888859bba36c1d04e"
+                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/cerberus-0.2.1/cerberus-0.2.1-windows.zip",
+                                     "size":  3220898,
+                                     "sha256":  "14ccc5336e3bc92cdd249cffff4d2c17533360b7dbf34f1eac384882df83f6d0"
                                  }
                      },
                      {
