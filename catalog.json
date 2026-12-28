@@ -9,8 +9,8 @@
                          "category":  "Mix",
                          "colour":  "1fae5c",
                          "picture":  "https://raw.githubusercontent.com/ladikaram-design/crft-konstruktion-downloads/main/pictures/phase-police-6b6b310a.png",
-                         "version":  "1.4.2",
-                         "notes":  "A test of the update button. Nothing in the plugin has changed.",
+                         "version":  "1.4.3",
+                         "notes":  "Closing the plugin window can no longer freeze your DAW when the screen is asleep or was disconnected.",
                          "beta":  true,
                          "access":  "free",
                          "oldNames":  [
@@ -20,14 +20,9 @@
 
                                     ],
                          "win":  {
-                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/phase-police-1.4.2/phase-police-1.4.2-windows.zip",
-                                     "size":  3181185,
-                                     "sha256":  "bc36df2ab52e7ee2f3c74886453c903f715d713275ee54d8a77c94e26b759227"
-                                 },
-                         "mac":  {
-                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/phase-police-1.4.2/phase-police-1.4.2-mac.zip",
-                                     "size":  8923919,
-                                     "sha256":  "1a4411df11350a9295d73942dd1f80ae48fb0f071bedfbc14bef70f571629960"
+                                     "url":  "https://github.com/ladikaram-design/crft-konstruktion-downloads/releases/download/phase-police-1.4.3/phase-police-1.4.3-windows.zip",
+                                     "size":  3181198,
+                                     "sha256":  "ab4cf9ef8dd4ef9a8f0f510dc5602139ccca6ee31b847f42981147d84da2ab97"
                                  }
                      },
                      {
